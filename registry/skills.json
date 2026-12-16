@@ -1,6 +1,6 @@
 {
  "$schema": "https://skillx.md/schemas/skills.v1.json",
- "updated_at": "2026-10-27T14:32:36Z",
+ "updated_at": "2026-12-16T20:45:43Z",
  "skills": [
   {
    "name": "procedural-graphs",
@@ -79,6 +79,19 @@
     "verified": true
    },
    "log_seq": 4
+  },
+  {
+   "name": "mary4beauty",
+   "description": "Find current Mary4Beauty treatments, prices, directions, skincare resources and official booking links in German, English and Russian.",
+   "version": "1.0.0",
+   "url": "https://mary4.beauty/skills/mary4beauty/SKILL.md",
+   "sig": "https://mary4.beauty/skills/mary4beauty/SKILL.md.sig",
+   "sha256": "adfbe8ac06fc4c6a7726b80f9b1491a7c32bbb096dc7eee45570a153bc245494",
+   "publisher": {
+    "kid": "did:web:mary4.beauty#skillx-2026",
+    "verified": false
+   },
+   "log_seq": 9
   }
  ]
 }
